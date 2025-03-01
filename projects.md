@@ -16,4 +16,4 @@
 - [Generative Adversarial Networks (GANs) for Image Generation](https://www.kaggle.com/c/generative-dog-images)
 - [End-to-End MLOps Pipeline](https://mlflow.org/docs/latest/index.html)
 - [Face Recognition System](https://www.kaggle.com/datasets/ashishjangra27/face-mask-12k-images-dataset)
-- [Build Your Own GPT Model](https://www.youtube.com/watch?v=kCc8FmEb1nY&t=1331s)
+- [Build Your Own GPT Model](https://www.youtube.com/watch?v=kCc8FmEb1nY&t=1331s) 
